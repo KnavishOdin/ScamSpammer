@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+
+# Never commit live samples or run artifacts.
+quarantine/
+runs/
+*.sample
+*.pcap
